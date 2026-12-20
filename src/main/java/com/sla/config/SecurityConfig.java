@@ -60,7 +60,7 @@ public class SecurityConfig {
         CorsConfiguration configuration = new CorsConfiguration();
 
         configuration.setAllowedOrigins(List.of(
-            "https://sla-based-ticket-aging-and-breach-management-m.vercel.app"
+            "https://sla-based-ticket-aging-and-breach-m.vercel.app"
         ));
 
         configuration.setAllowedMethods(List.of(
@@ -104,3 +104,4 @@ public class SecurityConfig {
             .build();
     }
 }
+
